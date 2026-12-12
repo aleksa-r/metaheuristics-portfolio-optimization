@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metaopt"
+version = "1.0.0"
+description = "Small, readable metaheuristic optimisers (Artificial Bee Colony, PSO, Differential Evolution) with benchmark functions and a mean-risk portfolio example."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Aleksa Radosavčević", email = "aleksaradosavcevic@gmail.com" }]
+requires-python = ">=3.10"
+keywords = ["metaheuristics", "artificial-bee-colony", "particle-swarm", "differential-evolution", "optimization", "portfolio"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.36"]
+yahoo = ["yfinance>=0.2.40"]
+dev = ["pytest>=7", "ruff>=0.4", "streamlit>=1.36"]
+
+[project.scripts]
+metaopt = "metaopt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"metaopt.data" = ["*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
