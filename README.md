@@ -1,8 +1,9 @@
 # 🐝 metaopt: metaheuristic optimisation, readable and tested
 
-[![CI](https://github.com/aleksa-r/metaheuristics-portolio-optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/metaheuristics-portolio-optimization/actions/workflows/ci.yml)
+[![CI](https://github.com/aleksa-r/metaheuristics-portfolio-optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/aleksa-r/metaheuristics-portfolio-optimization/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://swarm-optimization-playground.streamlit.app)
 
 Small, dependency-light implementations of three nature-inspired optimisers:
 
@@ -17,13 +18,15 @@ end-to-end example: **mean-risk portfolio selection** with four risk measures, r
 real stock prices. A web app lets anyone watch the swarms search and try the portfolio
 builder without writing code.
 
+**▶ Try it online, no installation: [swarm-optimization-playground.streamlit.app](https://swarm-optimization-playground.streamlit.app)**
+
 ![Algorithm playground](docs/app_playground.png)
 
 ## Quick start
 
 ```bash
-git clone https://github.com/aleksa-r/metaheuristics-portolio-optimization.git
-cd metaheuristics-portolio-optimization
+git clone https://github.com/aleksa-r/metaheuristics-portfolio-optimization.git
+cd metaheuristics-portfolio-optimization
 pip install -e ".[app]"            # or: conda env create -f environment.yml
 streamlit run app/streamlit_app.py # web app
 python examples/demo.py            # scripted tour, writes figures to demo_output/
